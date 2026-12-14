@@ -5,3 +5,8 @@
 
 - **線上發布網址**：https://skypai0326.github.io/course-personal-automation/
 - **課程大綱**：`_outlines/`
+
+## 內部教案與規劃文件位址（2026-12-14 公私分離）
+- 本課程講師教案（`_lessons/`）與內部品質關卡／規劃文件統一收攏於私有倉庫：
+  - https://github.com/SKYPAI0326/private-course-lessons/tree/main/course-personal-automation
+- 公開倉僅保留學員講義頁面、公開資源與 `_outlines/` 大綱。
