@@ -1,0 +1,1 @@
+window.__COURSE_MAP={"1":{"title":"Bridge 轉譯與整合專題","dir":"","toc":null,"items":{"1":{"f":"bridge-1.html","no":"1-1","t":"把 Make 成果轉成 n8n 的平台地圖","s":7},"2":{"f":"integration-capstone.html","no":"1-2","t":"把 Make 契約帶進 n8n","s":6}}}};
